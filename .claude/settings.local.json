@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/alexdomanchuk/Desktop/Screenshots/**)",
+      "Bash(pdflatex:*)",
+      "Read(//Users/alexdomanchuk/Downloads/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
